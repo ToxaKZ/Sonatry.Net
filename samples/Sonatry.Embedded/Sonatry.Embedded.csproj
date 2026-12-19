@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><IsPackable>false</IsPackable></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Sonatry.Net/Sonatry.Net.csproj" />
+    <ProjectReference Include="../../src/Sonatry.Data.Net/Sonatry.Data.Net.csproj" />
+  </ItemGroup>
+</Project>

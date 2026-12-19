@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><Description>Embeddable Sonatry application host with plugin composition, configuration and shared services.</Description></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Sonatry.Api.Contracts/Sonatry.Api.Contracts.csproj" />
+    <ProjectReference Include="../Sonatry.Configuration/Sonatry.Configuration.csproj" />
+    <ProjectReference Include="../Sonatry.Application/Sonatry.Application.csproj" />
+    <ProjectReference Include="../Sonatry.Presentation.Abstractions/Sonatry.Presentation.Abstractions.csproj" />
+  </ItemGroup>
+</Project>

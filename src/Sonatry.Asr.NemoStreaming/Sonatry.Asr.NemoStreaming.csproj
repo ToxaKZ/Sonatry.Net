@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><Description>Optional streaming NeMo transducer plugin for Sonatry hosts.</Description></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Sonatry.Abstractions/Sonatry.Abstractions.csproj" />
+    <ProjectReference Include="../Sonatry.Configuration/Sonatry.Configuration.csproj" />
+    <PackageReference Include="org.k2fsa.sherpa.onnx" />
+  </ItemGroup>
+</Project>

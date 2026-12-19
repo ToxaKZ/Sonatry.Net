@@ -1,0 +1,26 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Sonatry.Net/Sonatry.Net.csproj" />
+    <Project Path="src/Sonatry.Data.Net/Sonatry.Data.Net.csproj" />
+    <Project Path="src/Sonatry.Abstractions/Sonatry.Abstractions.csproj" />
+    <Project Path="src/Sonatry.Core/Sonatry.Core.csproj" />
+    <Project Path="src/Sonatry.Application/Sonatry.Application.csproj" />
+    <Project Path="src/Sonatry.Configuration/Sonatry.Configuration.csproj" />
+    <Project Path="src/Sonatry.Presentation.Abstractions/Sonatry.Presentation.Abstractions.csproj" />
+    <Project Path="src/Sonatry.Api.Contracts/Sonatry.Api.Contracts.csproj" />
+    <Project Path="src/Sonatry.Net.Host/Sonatry.Net.Host.csproj" />
+    <Project Path="src/Sonatry.Asr.Whisper/Sonatry.Asr.Whisper.csproj" />
+    <Project Path="src/Sonatry.Asr.Parakeet/Sonatry.Asr.Parakeet.csproj" />
+    <Project Path="src/Sonatry.Asr.Qwen3/Sonatry.Asr.Qwen3.csproj" />
+    <Project Path="src/Sonatry.Asr.NemoStreaming/Sonatry.Asr.NemoStreaming.csproj" />
+    <Project Path="src/Sonatry.Asr.WhisperTransformers/Sonatry.Asr.WhisperTransformers.csproj" />
+    <Project Path="src/Sonatry.Audio.Silero/Sonatry.Audio.Silero.csproj" />
+    <Project Path="src/Sonatry.Audio.Segmentation/Sonatry.Audio.Segmentation.csproj" />
+    <Project Path="src/Sonatry.Audio.MacOS/Sonatry.Audio.MacOS.csproj" />
+    <Project Path="src/Sonatry.Audio.Wav/Sonatry.Audio.Wav.csproj" />
+    <Project Path="src/Sonatry.Audio.Meter/Sonatry.Audio.Meter.csproj" />
+    <Project Path="src/Sonatry.Storage.Sqlite/Sonatry.Storage.Sqlite.csproj" />
+  </Folder>
+  <Folder Name="/samples/"><Project Path="samples/Sonatry.Embedded/Sonatry.Embedded.csproj" /></Folder>
+  <Folder Name="/tests/"><Project Path="tests/Sonatry.Net.Verification/Sonatry.Net.Verification.csproj" /></Folder>
+</Solution>

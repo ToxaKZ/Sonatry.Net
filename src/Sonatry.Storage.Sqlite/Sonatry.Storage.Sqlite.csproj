@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Sonatry.Abstractions/Sonatry.Abstractions.csproj" />
+    <ProjectReference Include="../Sonatry.Data.Net/Sonatry.Data.Net.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Sonatry.Configuration/Sonatry.Configuration.csproj" />
+  </ItemGroup>
+</Project>

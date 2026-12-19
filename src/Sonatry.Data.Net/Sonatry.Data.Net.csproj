@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><Description>.NET bindings for the native Sonatry Data library.</Description></PropertyGroup>
+  <ItemGroup><Compile Include="../Interop/*.cs" Link="Interop/%(Filename)%(Extension)" /></ItemGroup>
+  <ItemGroup Condition="'$(SonatryDataNativePath)' != ''">
+    <None Include="$(SonatryDataNativePath)" Pack="true" PackagePath="runtimes/$(SonatryNativeRid)/native/" Visible="false" />
+  </ItemGroup>
+</Project>

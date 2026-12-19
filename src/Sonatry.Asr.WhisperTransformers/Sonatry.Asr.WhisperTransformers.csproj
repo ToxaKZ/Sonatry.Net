@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Optional local Whisper Safetensors plugin for Sonatry hosts.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Sonatry.Configuration/Sonatry.Configuration.csproj" />
+  </ItemGroup>
+</Project>

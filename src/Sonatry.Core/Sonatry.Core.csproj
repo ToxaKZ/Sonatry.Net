@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Sonatry.Abstractions/Sonatry.Abstractions.csproj" />
+    <ProjectReference Include="../Sonatry.Net/Sonatry.Net.csproj" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+  </ItemGroup>
+</Project>

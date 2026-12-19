@@ -1,0 +1,39 @@
+name: Build and test
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: macos-latest
+    timeout-minutes: 35
+    defaults:
+      run:
+        working-directory: Sonatry.Net
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          path: Sonatry.Net
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          repository: ToxaKZ/Sonatry.Data
+          path: Sonatry.Data
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          global-json-file: Sonatry.Net/global.json
+      - run: dotnet restore Sonatry.Net.slnx --locked-mode
+      - run: dotnet build Sonatry.Net.slnx -c Release --no-restore
+      - name: Build native storage
+        working-directory: Sonatry.Data
+        run: cargo build --release --locked
+      - name: Verify the embedded archive
+        env:
+          SONATRY_DATA_LIBRARY: ${{ github.workspace }}/Sonatry.Data/target/release/libsonatry_data.dylib
+        run: dotnet run --project tests/Sonatry.Net.Verification -c Release --no-build
+      - name: Check local NuGet packages
+        run: |
+          for project in src/*/*.csproj; do
+            dotnet pack "$project" -c Release --no-build --no-restore -o artifacts/packages
+          done
