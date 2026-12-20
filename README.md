@@ -2,8 +2,10 @@
 
 [Sonatry](https://github.com/ToxaKZ/Sonatry#readme) / [Build and verify](#build-and-verify) · [Embedded example](samples/Sonatry.Embedded) · [MIT](LICENSE)
 
-.NET 10 SDK family for Sonatry: independent Core/Data bindings, an optional
-embeddable application host and native module adapters.
+Use [Sonatry.Core](https://github.com/ToxaKZ/Sonatry.Core) and
+[Sonatry.Data](https://github.com/ToxaKZ/Sonatry.Data) from .NET 10.
+The SDK loads the Rust libraries through their C ABI. The C# project
+[`src/Sonatry.Core`](src/Sonatry.Core) manages sessions for the optional application host.
 The current development version is `0.2.0-alpha.1`, ABI 1. The tested native target
 is macOS ARM64.
 
@@ -113,7 +115,7 @@ var matches = data.Search("реплика");
 application documents. Source references identify exact segment revisions.
 Revision conflicts roll back the entire batch. `ReadAudio` fills a caller-owned
 PCM16 buffer for a committed frame range; audio is never encoded as JSON/base64.
-Native Data rejects foreign/legacy databases before modifying their schema.
+Data rejects incompatible databases without changing their schema.
 `Invoke` exposes native plugin operations using their JSON contracts.
 
 Synchronous calls may perform native work or storage IO. Run them away from the
@@ -121,7 +123,7 @@ UI thread. Long-running session waits and cleanup have asynchronous methods.
 
 ## Optional application host
 
-The neutral dependency closure lives in this repository: `Sonatry.Abstractions`,
+The host uses the following projects in this repository — `Sonatry.Abstractions`,
 `Sonatry.Core` (the .NET native facade), `Sonatry.Application`,
 `Sonatry.Configuration`, `Sonatry.Presentation.Abstractions`,
 `Sonatry.Api.Contracts` and `Sonatry.Net.Host`. These projects do not reference
